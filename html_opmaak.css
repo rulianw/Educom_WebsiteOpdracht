@@ -1,0 +1,161 @@
+/* -------------------------
+   Button & Link Styles
+---------------------------*/
+a {
+    text-decoration: none;
+    background-color: #8b0000; /* dark red */
+    color: #f0f0f0;            /* off-white text */
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+a:hover,
+a:active {
+    background-color: #5a0000; /* darker red on hover */
+}
+
+/* -------------------------
+   Alert Message Box
+---------------------------*/
+.alert {
+    padding: 20px;
+    background-color: #8b0000; /* dark red */
+    color: #f0f0f0;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+/* Close Button */
+.close_button {
+    margin-left: 15px;
+    color: #f0f0f0;
+    font-weight: bold;
+    float: right;
+    font-size: 22px;
+    line-height: 20px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close_button:hover {
+    color: #000;
+}
+
+/* -------------------------
+   Header & Centered Elements
+---------------------------*/
+div.text_align_header,
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+}
+
+div.text_align_header {
+    height: 48px;
+}
+
+/* -------------------------
+   Paragraph Border
+---------------------------*/
+p.dotted {
+    border: 2px solid #556b2f; /* dark desaturated green */
+    padding: 5px 10px;
+    display: inline-block;
+    color: #333;
+    border-radius: 4px;
+}
+
+/* -------------------------
+   Floating Elements
+---------------------------*/
+.float_parent_element { 
+    width: 100%; 
+} 
+
+.float_child_element {  
+    float: left;
+    width: 100px;
+    padding: 10px;
+    color: #f0f0f0;
+    box-sizing: border-box;
+} 
+
+/* -------------------------
+   Footer
+---------------------------*/
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 800px;
+    height: 50px;
+    background-color: #556b2f; /* dark green */
+    color: #f0f0f0;
+    text-align: right;
+    padding-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* -------------------------
+   Menu
+---------------------------*/
+.menu {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    width: 800px;
+}
+
+.menu-item {
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 2px solid rgb(125, 46, 46); 
+    background-color: rgb(125, 46, 46); 
+    color: #f0f0f0;
+    border-radius: 4px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.menu-item:hover {
+    background-color: rgb(50, 27, 27);
+    border-color: rgb(50, 27, 27); 
+}
+
+body {
+    font-family: "monospace", monospace;
+}
+
+/*star buttons*/
+.rate{
+    background-color: transparent;
+    border: none;
+    color: #777070;
+    font-size: 20px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.rate:hover {
+    color: #ffcc00; /* gold color on hover */
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;       
+    gap: 20px;             
+}
+
+.product {
+    width: 250px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    background-color: #fafafa;
+}
